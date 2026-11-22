@@ -38,14 +38,14 @@ Not sure where to begin? Eight picks, one per area:
 
 ## Recently added
 
-- [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion): art styles turned into animation made in code. ([Animation Styles](#animation-styles))
-- [scenario-labs/skills](https://github.com/scenario-labs/skills): generate images, video, audio and 3D from the agent. ([Image & Asset Generation](#image--asset-generation))
-- [geo-sleuth](https://github.com/Oldcircle/geo-sleuth): find where a photo was taken. ([Investigation & Analysis](#investigation--analysis))
-- [blender-skills](https://github.com/EL4CTEO/blender-skills): 28 Blender workflow skills. ([3D](#3d))
-- [coucou](https://github.com/Louis-CFM/coucou): agent sessions and permission prompts in your Mac notch. ([Clients & UIs](#clients--uis))
-- [rederive](https://github.com/EricJujianZou/rederive): learn a codebase by re-deriving it yourself. ([Guides & Learning](#guides--learning))
-- [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance): current web-platform guides for the agent. ([Docs & Databases](#docs--databases))
-- [claude-hud](https://github.com/jarrodwatts/claude-hud): a live status bar for context, limits and agents. ([Token Saving & Cost](#token-saving--cost))
+- [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin): a plan, build, review and learn loop. ([Workflow & Planning](#workflow--planning))
+- [SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework): 30 slash commands for the whole dev lifecycle. ([Workflow & Planning](#workflow--planning))
+- [ccpm](https://github.com/automazeio/ccpm): project management with GitHub Issues and worktrees. ([Workflow & Planning](#workflow--planning))
+- [trailofbits/skills](https://github.com/trailofbits/skills): security audit skills from Trail of Bits. ([Code Review & Safety](#code-review--safety))
+- [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): turn a codebase into an interactive graph. ([Code Intelligence](#code-intelligence))
+- [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs): skills for AI research from idea to paper. ([Web Research](#web-research))
+- [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing): remove AI patterns from your writing. ([Style & Fiction](#style--fiction))
+- [n8n-skills](https://github.com/czlonkowski/n8n-skills): skills for building n8n workflows. ([Notes & Knowledge](#notes--knowledge))
 
 ## Video
 
@@ -243,6 +243,9 @@ Add structure to how the agent plans, reviews and tests, so it stops jumping str
 | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | plugin | 67 skills for languages, frameworks, DevOps and security, plus 9 epic workflow commands that need an Atlassian MCP server. |
 | [tstack](https://github.com/t3dotgg/tstack) | skills | Theo's everyday PR skills for Claude Code and Codex: full-send takes a change to a merged PR, plus council review, babysit-pr and takeover. Needs the GitHub CLI; full-send can merge without you watching, and council and sol-loop call other providers' models. |
 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | MCP | MCP server that gives Claude n8n node docs, templates and workflow tools. Telemetry is on by default (opt-out); with your n8n key it can edit and run workflows. |
+| [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | plugin | MIT plugin of 38 skills that runs a brainstorm, plan, build, review and capture-what-you-learned loop, for Claude Code, Cursor, Codex and others. |
+| [SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | framework | MIT framework that adds 30 slash commands covering the development lifecycle from brainstorming to deployment. |
+| [ccpm](https://github.com/automazeio/ccpm) | skill | MIT project-management skill system that uses GitHub Issues and git worktrees so several agents can work on a project in parallel. |
 
 ### Multi-Agent & Orchestration
 
@@ -301,6 +304,8 @@ Review code and stop the agent from doing damage.
 | [open-code-review](https://github.com/alibaba/open-code-review) | CLI + plugin | Reads your git diff and has an LLM write line-level review comments; has a Claude Code plugin. Needs your own LLM key unless you use delegate mode, and sends the diff to that model. |
 | [cc-safety-net](https://github.com/kenryu42/cc-safety-net) | hook | Hook that blocks destructive shell commands and reads of secrets such as SSH keys and `.env` before the agent runs them. Not a sandbox. |
 | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | skill | An Apache-2.0 security scanner that checks agent skills, including Claude Code skills, for prompt injection, data exfiltration and supply-chain risks before install. |
+| [tdd-guard](https://github.com/nizos/tdd-guard) | hook | MIT hook that enforces test-driven development by blocking changes that skip the tests. The project has since grown into Probity, so check which one to install. |
+| [trailofbits/skills](https://github.com/trailofbits/skills) | plugin marketplace | Trail of Bits skills and plugins for security analysis, testing and audit work (CC-BY-SA-4.0). |
 
 ### Token Saving & Cost
 
@@ -359,6 +364,7 @@ Help the agent understand a large codebase without re-reading it. Memory tools a
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | MCP | Indexes your repo into a local knowledge graph so Claude can query structure instead of re-reading files. The installer runs a curl or PowerShell script. |
 | [serena](https://github.com/oraios/serena) | MCP | Toolkit that gives Claude IDE-style semantic code search, editing and refactoring. GPL-3.0; an optional JetBrains plugin is paid. |
 | [floorplan](https://github.com/haydenschmitty/floorplan) | plugin | Claude Code plugin that has Claude read your codebase and draw an interactive plain-English map of its parts, files and connections. Runs locally on your existing Claude plan. |
+| [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | plugin | MIT tool that turns a codebase into an interactive knowledge graph you can open without an LLM. It installs with a curl-to-bash script, so read it first; the README also promotes the team's commercial agent. |
 
 ### Browser & Computer Control
 
@@ -377,6 +383,7 @@ Let the agent read, search and browse the web, or drive a desktop app or a phone
 | [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | MCP | MCP server that lets Claude control iOS and Android simulators, emulators and real devices. Telemetry is on by default; optional paid cloud devices. |
 | [agent-desktop](https://github.com/vercel-labs/agent-desktop) | CLI | Apache-2.0 CLI from Vercel Labs that lets an AI agent see and operate desktop apps on macOS, Windows and Linux through the accessibility tree. Works with any agent that can run shell commands; it doesn't mention Claude by name. Snapshots can contain private desktop content. |
 | [cua](https://github.com/trycua/cua) | app | Open-source infrastructure for computer-use agents (desktop-app driver, local VMs, sandboxes), with a Claude Code integration. Freemium: the hosted Spaces app has paid tiers. The agents control desktop apps, so review before running. |
+| [playwright-skill](https://github.com/lackeyjb/playwright-skill) | skill | MIT skill, also a Claude Code plugin, that has the agent write and run Playwright browser automation on the fly, from page tests to multi-step flows. |
 
 ### Docs & Databases
 
@@ -459,6 +466,7 @@ Make writing sound human, plain or story-like.
 | [humanizer](https://github.com/blader/humanizer) | skill | An MIT-licensed skill that rewrites AI-sounding text to read as human, based on Wikipedia's Signs of AI writing guide. |
 | [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | skill | A free MIT-licensed skill and Claude Code plugin that makes Claude write in ASD-STE100 Simplified Technical English. |
 | [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) | skills | 14 skills for writing Chinese web novels: outlines, drafting and de-AI editing. README is Chinese-first; cover images need a paid image API. |
+| [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | skill | MIT skill that audits and rewrites text to remove AI writing patterns, with detect-only and edit-in-place modes and voice profiles. |
 
 [↑ Contents](#contents)
 
@@ -472,6 +480,7 @@ Research a topic across the web and write it up with sources.
 |---|---|---|
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | plugin | Researches a topic across Reddit, X, YouTube, Hacker News and the web from the last 30 days and writes a sourced summary. Sends search queries to those platforms. |
 | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | app + skill | Research agent that searches the web and your files and writes a cited report; installs as a Claude skill. Free code, but needs your own OpenAI and Tavily keys (about $0.40 a run). |
+| [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | skills | MIT library of skills that helps an agent run AI research and engineering work from idea to paper. |
 
 ### Investigation & Analysis
 
@@ -497,6 +506,7 @@ Turn notes and sources into something Claude can work with.
 | [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | plugin | Claude Code plugin that turns sources into a linked Obsidian wiki of plain Markdown notes. Free, local, says no telemetry. |
 | [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | plugin | Persistent memory in an Obsidian vault with about 48 slash commands. Optional paid keys (Gemini, Perplexity, xAI) and an opt-in scheduled agent. |
 | [notebooklm-py](https://github.com/teng-lin/notebooklm-py) | skill | Unofficial Python API, CLI and skill for Google NotebookLM; needs a NotebookLM account. |
+| [n8n-skills](https://github.com/czlonkowski/n8n-skills) | skills | MIT skills for building n8n workflows with the n8n-mcp server. The author also sells n8n automation services. |
 
 ### Product & Business
 

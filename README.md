@@ -38,14 +38,14 @@ Not sure where to begin? Eight picks, one per area:
 
 ## Recently added
 
+- [unity-mcp](https://github.com/CoplayDev/unity-mcp): control the Unity Editor from Claude. ([Game Dev](#game-dev))
+- [Unity-MCP](https://github.com/IvanMurzak/Unity-MCP): Unity scenes, assets and code through MCP. ([Game Dev](#game-dev))
+- [godogen](https://github.com/htdt/godogen): skills for building games in Godot and more. ([Game Dev](#game-dev))
 - [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin): a plan, build, review and learn loop. ([Workflow & Planning](#workflow--planning))
 - [SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework): 30 slash commands for the whole dev lifecycle. ([Workflow & Planning](#workflow--planning))
 - [ccpm](https://github.com/automazeio/ccpm): project management with GitHub Issues and worktrees. ([Workflow & Planning](#workflow--planning))
 - [trailofbits/skills](https://github.com/trailofbits/skills): security audit skills from Trail of Bits. ([Code Review & Safety](#code-review--safety))
 - [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): turn a codebase into an interactive graph. ([Code Intelligence](#code-intelligence))
-- [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs): skills for AI research from idea to paper. ([Web Research](#web-research))
-- [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing): remove AI patterns from your writing. ([Style & Fiction](#style--fiction))
-- [n8n-skills](https://github.com/czlonkowski/n8n-skills): skills for building n8n workflows. ([Notes & Knowledge](#notes--knowledge))
 
 ## Video
 
@@ -431,6 +431,9 @@ Build a game: engine skills, MCP servers and a full studio workflow.
 | [godot-mcp](https://github.com/Coding-Solo/godot-mcp) | MCP | Lets Claude launch the Godot editor, run projects and read debug output. |
 | [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | skill + agents | Turns a Claude Code session into a game studio with 49 specialised agents, 70+ workflow skills, hooks and rules covering design, programming, art, audio, QA and production. MIT licensed. |
 | [sprite-gen](https://github.com/aldegad/sprite-gen) | skill | Claude skill and Python CLI that turns one base image into clean transparent game sprite atlases and animation loops. Uses your own image/video provider keys, so generation can cost money. |
+| [unity-mcp](https://github.com/CoplayDev/unity-mcp) | MCP | MIT bridge between your AI assistant and the Unity Editor, so Claude can read and change scenes, assets and scripts and run tests. |
+| [Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) | MCP + skills | Apache-2.0 plugin that lets Claude Code and other agents read and change Unity scenes, prefabs, assets and C# code, with an edit and test loop. The MCP server can run locally or hosted, so check where yours runs. |
+| [godogen](https://github.com/htdt/godogen) | skills | MIT skills for building games with Godot, Bevy, Babylon.js or three.js, with headless screenshots and video capture and optional asset generation. Generation uses your own paid API keys, and the agent asks before its first paid call. |
 
 ### Modding
 

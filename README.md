@@ -38,14 +38,14 @@ Not sure where to begin? Eight picks, one per area:
 
 ## Recently added
 
+- [claude-plugins-official](https://github.com/anthropics/claude-plugins-official): the Anthropic plugin directory. ([Skill & Plugin Directories](#skill--plugin-directories))
+- [stitch-skills](https://github.com/google-labs-code/stitch-skills): design skills for Google Stitch. ([UI](#ui))
+- [claudian](https://github.com/YishenTu/claudian): Claude Code inside Obsidian. ([Clients & UIs](#clients--uis))
+- [app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots): store screenshots from your agent. ([Social Content](#social-content))
+- [sepia](https://github.com/Nanako0129/sepia): remove AI tells from writing. ([Style & Fiction](#style--fiction))
 - [rea-video](https://github.com/JuneYaooo/rea-video): break a video down shot by shot. ([Editing](#editing))
 - [claude-code-harness](https://github.com/Chachamaru127/claude-code-harness): checks around your Claude Code work. ([Workflow & Planning](#workflow--planning))
 - [onlook](https://github.com/onlook-dev/onlook): design directly in real code. ([UI](#ui))
-- [openwork](https://github.com/different-ai/openwork): an open-source Cowork alternative. ([Clients & UIs](#clients--uis))
-- [VidBee](https://github.com/nexmoe/VidBee): download and transcribe video locally. ([Media Tools](#media-tools))
-- [unity-mcp](https://github.com/CoplayDev/unity-mcp): control the Unity Editor from Claude. ([Game Dev](#game-dev))
-- [Unity-MCP](https://github.com/IvanMurzak/Unity-MCP): Unity scenes, assets and code through MCP. ([Game Dev](#game-dev))
-- [godogen](https://github.com/htdt/godogen): skills for building games in Godot and more. ([Game Dev](#game-dev))
 
 ## Video
 
@@ -142,6 +142,7 @@ Make agents produce better-looking interfaces.
 | [oil-ui](https://github.com/oil-oil/oil-ui) | skill | MIT UI design skill that studies peer products, explores several directions side by side and refines one against real screenshots. It checks ui.oiloil.org for updates and uploads nothing; set `OIL_NO_UPDATE_CHECK=1` to turn that off. |
 | [open-codesign](https://github.com/OpenCoworkAI/open-codesign) | app | Open-source (MIT) Claude Design alternative that turns prompts into prototypes, slides or PDFs; multi-model, bring your own key, local-first. |
 | [onlook](https://github.com/onlook-dev/onlook) | app | Apache-2.0 local-first editor where designers work in real code, using your own Claude Code or Codex account. Usage analytics are on by default in the official download. |
+| [stitch-skills](https://github.com/google-labs-code/stitch-skills) | skills | Apache-2.0 skills and plugins from Google Labs for designing with Google Stitch. Needs the Stitch MCP server and a Stitch API key, so your prompts go to Google. |
 
 ### Diagrams
 
@@ -211,6 +212,7 @@ Let Claude drive 3D software and teach it Blender workflows.
 | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | MCP | An Apache-2.0 MCP server that lets Claude Code search, read and publish on xiaohongshu.com (RedNote), including likes, favorites and comments. Publishes and comments from your account. |
 | [baoyu-skills](https://github.com/JimLiu/baoyu-skills) | skill | 20+ skills for content work such as comics, infographics, image generation and posting to X, WeChat and Weibo. Posting uses your logged-in browser; image skills call paid third-party APIs. |
 | [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 12 skills | Skills that draft LinkedIn posts, comments and replies in your voice and wait for your approval. Optional paid Apify (scraping) and Publora (auto-posting). |
+| [app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) | skill | MIT skill that scaffolds a Next.js editor for App Store and Google Play marketing screenshots, with real device frames. |
 
 Humanizing tools such as [humanizer](#style--fiction) are listed under Writing.
 
@@ -274,6 +276,7 @@ Desktop and mobile apps that sit on top of Claude Code.
 | [happy](https://github.com/slopus/happy) | app | MIT mobile, web and CLI client that runs Claude Code and other agents on your computer and lets you continue the sessions from your phone. Sessions sync through a relay server, end-to-end encrypted. |
 | [coucou](https://github.com/Louis-CFM/coucou) | app | MIT app that shows your agent sessions in the Mac notch (or the top of the screen on Windows and Linux) and lets you allow or deny Claude Code permission requests, with iPhone and Android companions. It also bundles extras such as dictation, a crypto portfolio pill and service integrations, so check what you switch on. |
 | [openwork](https://github.com/different-ai/openwork) | app | Open-source alternative to Claude Cowork, a desktop app built on OpenCode that works on your own files with any model. Code under `ee/` has a separate source-available licence. |
+| [claudian](https://github.com/YishenTu/claudian) | Obsidian plugin | MIT plugin that embeds Claude Code and other agents in your Obsidian vault, so the agent works on your notes. The project says it runs no telemetry. |
 
 ### Setup & Rules
 
@@ -474,6 +477,7 @@ Make writing sound human, plain or story-like.
 | [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) | skill | A free MIT-licensed skill and Claude Code plugin that makes Claude write in ASD-STE100 Simplified Technical English. |
 | [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) | skills | 14 skills for writing Chinese web novels: outlines, drafting and de-AI editing. README is Chinese-first; cover images need a paid image API. |
 | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | skill | MIT skill that audits and rewrites text to remove AI writing patterns, with detect-only and edit-in-place modes and voice profiles. |
+| [sepia](https://github.com/Nanako0129/sepia) | skill | MIT de-AI writing skill that repairs the structure of fiction and professional documents before touching word choice. |
 
 [↑ Contents](#contents)
 
@@ -579,6 +583,7 @@ Where to find more.
 | [awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) | list | Curated list of patterns and tools for the harness around an AI model: context delivery, tool design, skills and MCP, memory, permissions and verification. Not Claude-only. |
 | [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | list | Hand-curated list of Claude Code skills, agents, plugins, hooks, status lines and tooling. CC BY-NC-ND licence: link to it, don't copy its content. |
 | [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | list | Curated list of 1,000+ agent skills from official teams and the community. Works across several agents, Claude Code included. |
+| [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | directory | Anthropic-managed directory of Claude Code plugins. Third-party plugins in it can run code, so read a plugin before installing it. |
 
 **Security:** skills run commands on your machine, so read a skill before you install it.
 

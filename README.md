@@ -38,14 +38,14 @@ Not sure where to begin? Eight picks, one per area:
 
 ## Recently added
 
+- [rea-video](https://github.com/JuneYaooo/rea-video): break a video down shot by shot. ([Editing](#editing))
+- [claude-code-harness](https://github.com/Chachamaru127/claude-code-harness): checks around your Claude Code work. ([Workflow & Planning](#workflow--planning))
+- [onlook](https://github.com/onlook-dev/onlook): design directly in real code. ([UI](#ui))
+- [openwork](https://github.com/different-ai/openwork): an open-source Cowork alternative. ([Clients & UIs](#clients--uis))
+- [VidBee](https://github.com/nexmoe/VidBee): download and transcribe video locally. ([Media Tools](#media-tools))
 - [unity-mcp](https://github.com/CoplayDev/unity-mcp): control the Unity Editor from Claude. ([Game Dev](#game-dev))
 - [Unity-MCP](https://github.com/IvanMurzak/Unity-MCP): Unity scenes, assets and code through MCP. ([Game Dev](#game-dev))
 - [godogen](https://github.com/htdt/godogen): skills for building games in Godot and more. ([Game Dev](#game-dev))
-- [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin): a plan, build, review and learn loop. ([Workflow & Planning](#workflow--planning))
-- [SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework): 30 slash commands for the whole dev lifecycle. ([Workflow & Planning](#workflow--planning))
-- [ccpm](https://github.com/automazeio/ccpm): project management with GitHub Issues and worktrees. ([Workflow & Planning](#workflow--planning))
-- [trailofbits/skills](https://github.com/trailofbits/skills): security audit skills from Trail of Bits. ([Code Review & Safety](#code-review--safety))
-- [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): turn a codebase into an interactive graph. ([Code Intelligence](#code-intelligence))
 
 ## Video
 
@@ -58,9 +58,10 @@ Let an agent cut, caption and assemble video from your footage.
 | [openfilm](https://github.com/openfilm/openfilm) | skill + desktop app | Open-source AI video agent: Claude writes a film as HTML pages with a frame(t) function, and a local browser Studio editor lets you edit and render it (MIT; desktop app available). |
 | [concat](https://github.com/jub0t/concat) | app + MCP server | Free, open-source, local video editor (CapCut alternative) with auto-captions, background removal, 4K export, no watermark, and a built-in MCP server (`concat --mcp`) for AI agents. |
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | skill | An Apache-2.0 Claude Code skill that builds cinematic product promo videos with Remotion from your own screenshots and copy. Remotion may need a paid license for companies. |
-| [OpenMontage](https://github.com/calesthio/OpenMontage) | app | An AGPL-3.0 open-source agentic video production system with 12 pipelines and 100+ tools that turns Claude Code into a video studio. Optional paid API keys; AGPL-3.0. |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | app | An AGPL-3.0 open-source agentic video production system with 12 pipelines and 100+ tools that turns Claude Code into a video studio. Optional paid API keys; AGPL-3.0. |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | MCP | A free MIT-licensed local video editor for coding agents with 42 FFmpeg tools and an MCP server that works with Claude Code. |
 | [claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | plugin | Claude Code plugin that gives Claude video frames (via ffmpeg) and audio transcripts so it can watch videos. Free with local Whisper; cloud backends send audio to Google or OpenAI. |
+| [rea-video](https://github.com/JuneYaooo/rea-video) | skill | Apache-2.0 skill that breaks a video down shot by shot (filmed, AI-generated or coded) and how to remake it. A tools-only mode is offline; a video model such as Gemini is optional. |
 
 ### Motion Graphics
 
@@ -140,6 +141,7 @@ Make agents produce better-looking interfaces.
 | [design-extract](https://github.com/Manavarya09/design-extract) | CLI + plugin | Opens any URL in headless Chromium and extracts its design system as tokens, Tailwind and Figma files and a DESIGN.md. Optional `--smart` mode uses a sponsor's hosted classifier. |
 | [oil-ui](https://github.com/oil-oil/oil-ui) | skill | MIT UI design skill that studies peer products, explores several directions side by side and refines one against real screenshots. It checks ui.oiloil.org for updates and uploads nothing; set `OIL_NO_UPDATE_CHECK=1` to turn that off. |
 | [open-codesign](https://github.com/OpenCoworkAI/open-codesign) | app | Open-source (MIT) Claude Design alternative that turns prompts into prototypes, slides or PDFs; multi-model, bring your own key, local-first. |
+| [onlook](https://github.com/onlook-dev/onlook) | app | Apache-2.0 local-first editor where designers work in real code, using your own Claude Code or Codex account. Usage analytics are on by default in the official download. |
 
 ### Diagrams
 
@@ -216,7 +218,7 @@ Humanizing tools such as [humanizer](#style--fiction) are listed under Writing.
 
 | Name | Type | What it does |
 |---|---|---|
-| [harvey](https://github.com/ethanplusai/harvey) | app (runs on Claude Code) | Autonomous sales agent that runs on your Claude Code subscription: finds businesses, writes specific cold emails, reads replies and keeps a local dashboard, with drafts held in an outbox for your approval. |
+| [sellbird](https://github.com/ethanplusai/sellbird) | app (runs on Claude Code) | Formerly harvey. Sales agent that runs on your Claude Code subscription: finds businesses, writes specific cold emails, reads replies and keeps a local dashboard, with drafts held in an outbox for your approval. |
 
 
 [↑ Contents](#contents)
@@ -246,6 +248,7 @@ Add structure to how the agent plans, reviews and tests, so it stops jumping str
 | [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | plugin | MIT plugin of 38 skills that runs a brainstorm, plan, build, review and capture-what-you-learned loop, for Claude Code, Cursor, Codex and others. |
 | [SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | framework | MIT framework that adds 30 slash commands covering the development lifecycle from brainstorming to deployment. |
 | [ccpm](https://github.com/automazeio/ccpm) | skill | MIT project-management skill system that uses GitHub Issues and git worktrees so several agents can work on a project in parallel. |
+| [claude-code-harness](https://github.com/Chachamaru127/claude-code-harness) | plugin | MIT development harness for Claude Code and other agents that adds project instructions and checks around the work. Review the project changes its setup proposes before accepting. |
 
 ### Multi-Agent & Orchestration
 
@@ -270,6 +273,7 @@ Desktop and mobile apps that sit on top of Claude Code.
 | [opcode](https://github.com/winfunc/opcode) | app | AGPL-3.0 desktop GUI for Claude Code that manages sessions and custom agents, tracks usage and manages MCP servers. Independent of Anthropic. |
 | [happy](https://github.com/slopus/happy) | app | MIT mobile, web and CLI client that runs Claude Code and other agents on your computer and lets you continue the sessions from your phone. Sessions sync through a relay server, end-to-end encrypted. |
 | [coucou](https://github.com/Louis-CFM/coucou) | app | MIT app that shows your agent sessions in the Mac notch (or the top of the screen on Windows and Linux) and lets you allow or deny Claude Code permission requests, with iPhone and Android companions. It also bundles extras such as dictation, a crypto portfolio pill and service integrations, so check what you switch on. |
+| [openwork](https://github.com/different-ai/openwork) | app | Open-source alternative to Claude Cowork, a desktop app built on OpenCode that works on your own files with any model. Code under `ee/` has a separate source-available licence. |
 
 ### Setup & Rules
 
@@ -505,7 +509,7 @@ Turn notes and sources into something Claude can work with.
 
 | Name | Type | What it does |
 |---|---|---|
-| [obsidian-skills](https://github.com/kepano/obsidian-skills) | skills | Agent skills by Obsidian's CEO for working with Obsidian, installable as a Claude Code plugin via the marketplace. |
+| [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | skills | Agent skills by Obsidian's CEO for working with Obsidian, installable as a Claude Code plugin via the marketplace. |
 | [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | plugin | Claude Code plugin that turns sources into a linked Obsidian wiki of plain Markdown notes. Free, local, says no telemetry. |
 | [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | plugin | Persistent memory in an Obsidian vault with about 48 slash commands. Optional paid keys (Gemini, Perplexity, xAI) and an opt-in scheduled agent. |
 | [notebooklm-py](https://github.com/teng-lin/notebooklm-py) | skill | Unofficial Python API, CLI and skill for Google NotebookLM; needs a NotebookLM account. |
@@ -599,6 +603,7 @@ Apps, models and datasets for video, image, audio and 3D. They run on their own 
 | [WhisperX](https://github.com/m-bain/whisperx) | CLI | Automatic speech recognition with word-level timestamps and speaker diarization, built on Whisper. |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | CLI | Feature-rich command-line audio/video downloader (Unlicense). |
 | [NVIDIA SimReady Central](https://huggingface.co/spaces/nvidia/simready-central) | app | NVIDIA Hugging Face Space for semantic search of physics-ready OpenUSD 3D assets with RTX simulation previews. |
+| [VidBee](https://github.com/nexmoe/VidBee) | desktop app | MIT app that downloads video and audio from 1000+ sites and transcribes them on your computer into a searchable library. Respect the terms of the sites you download from. |
 
 ### Local Models & OCR
 

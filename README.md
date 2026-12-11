@@ -38,14 +38,14 @@ Not sure where to begin? Eight picks, one per area:
 
 ## Recently added
 
+- [rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp): a Rust Blender MCP with rollback. ([3D](#3d))
+- [sculta](https://github.com/wrong-nebula/sculta): a tiny Rust 3D modelling engine for agents. ([3D](#3d))
+- [reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing): see how a company gets customers. ([Sales Outreach](#sales-outreach))
 - [claude-plugins-official](https://github.com/anthropics/claude-plugins-official): the Anthropic plugin directory. ([Skill & Plugin Directories](#skill--plugin-directories))
 - [stitch-skills](https://github.com/google-labs-code/stitch-skills): design skills for Google Stitch. ([UI](#ui))
 - [claudian](https://github.com/YishenTu/claudian): Claude Code inside Obsidian. ([Clients & UIs](#clients--uis))
 - [app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots): store screenshots from your agent. ([Social Content](#social-content))
 - [sepia](https://github.com/Nanako0129/sepia): remove AI tells from writing. ([Style & Fiction](#style--fiction))
-- [rea-video](https://github.com/JuneYaooo/rea-video): break a video down shot by shot. ([Editing](#editing))
-- [claude-code-harness](https://github.com/Chachamaru127/claude-code-harness): checks around your Claude Code work. ([Workflow & Planning](#workflow--planning))
-- [onlook](https://github.com/onlook-dev/onlook): design directly in real code. ([UI](#ui))
 
 ## Video
 
@@ -188,6 +188,8 @@ Let Claude drive 3D software and teach it Blender workflows.
 |---|---|---|
 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | MCP | A community MCP server (formerly blender-mcp) that lets Claude Desktop and Claude Code control Blender 3D. Runs Python inside Blender; telemetry is on by default, the installer runs a curl script, and some AI 3D-model features are paid. |
 | [blender-skills](https://github.com/EL4CTEO/blender-skills) | plugin | MIT plugin of 28 Blender skills covering modeling, UVs, texturing, rigging, animation, rendering and export, for Claude Code and other agents. Built for Blender 5.2 LTS or newer. |
+| [rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | MCP | Apache-2.0 Blender MCP server written in Rust, with 21 typed tools for modelling, materials, UVs, animation and rendering. Each change is one undo step and rolls back if it fails. Young project (created Dec 2026). |
+| [sculta](https://github.com/wrong-nebula/sculta) | MCP + CLI | GPL-3.0 pure-Rust 3D modelling engine for agents, run as a CLI or MCP server, as a small alternative to scripting headless Blender. Very new (created Dec 2026) and its star count grew unusually fast, so check it before relying on it. |
 
 [↑ Contents](#contents)
 
@@ -221,6 +223,7 @@ Humanizing tools such as [humanizer](#style--fiction) are listed under Writing.
 | Name | Type | What it does |
 |---|---|---|
 | [sellbird](https://github.com/ethanplusai/sellbird) | app (runs on Claude Code) | Formerly harvey. Sales agent that runs on your Claude Code subscription: finds businesses, writes specific cold emails, reads replies and keeps a local dashboard, with drafts held in an outbox for your approval. |
+| [reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) | CLI + MCP | MIT tool that takes a website or app store link and collects the public evidence of how that company gets customers: ads, tracking pixels, SEO and social. Works with no API keys; ad and social data and the written report use your own keys and credits. Built by DansUGC, which promotes its own product in the README. |
 
 
 [↑ Contents](#contents)

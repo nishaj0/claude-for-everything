@@ -376,6 +376,7 @@ Stop the agent forgetting everything between sessions. Obsidian tools are under 
 | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) | skill | Turns a technical book PDF into a chaptered skill Claude can consult on demand. Don't redistribute skills made from copyrighted books. |
 | [cognee](https://github.com/topoteretes/cognee) | plugin | Memory layer that turns documents, code and chats into a knowledge graph agents can search across sessions; installs as a Claude Code plugin and runs locally. Using an LLM key sends data to that provider; Cognee Cloud is an optional paid service. |
 | [agent-memory](https://github.com/tigerless-labs/agent-memory) | CLI + skill | MIT long-term memory for Claude Code and Codex: plain Markdown files are the source of truth, retrieval is local with no API key, and writes fire at conversation boundaries. |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | MCP server + plugin | Self-hosted, Apache-2.0 server where a team's Claude Code sessions (and other agents such as Codex and Cursor) share memory, a code index and document search; lessons linked to code are flagged when that code changes. Runs on your own machine or servers with Docker. |
 
 ### Code Intelligence
 

@@ -60,6 +60,7 @@ Let an agent cut, caption and assemble video from your footage.
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | skill | An Apache-2.0 Claude Code skill that builds cinematic product promo videos with Remotion from your own screenshots and copy. Remotion may need a paid license for companies. |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | app | An AGPL-3.0 open-source agentic video production system with 12 pipelines and 100+ tools that turns Claude Code into a video studio. Optional paid API keys; AGPL-3.0. |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | MCP | A free MIT-licensed local video editor for coding agents with 42 FFmpeg tools and an MCP server that works with Claude Code. |
+| [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | skill + MCP | MIT-licensed Claude Code skill that runs local commands to cut and caption footage and render editable timelines to MP4, with optional external media generation that can incur provider charges. |
 | [claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | plugin | Claude Code plugin that gives Claude video frames (via ffmpeg) and audio transcripts so it can watch videos. Free with local Whisper; cloud backends send audio to Google or OpenAI. |
 | [rea-video](https://github.com/JuneYaooo/rea-video) | skill | Apache-2.0 skill that breaks a video down shot by shot (filmed, AI-generated or coded) and how to remake it. A tools-only mode is offline; a video model such as Gemini is optional. |
 | [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | MCP | Controls DaVinci Resolve through its scripting API. Works best with the paid Studio edition; the free edition needs an in-app workaround that newer versions limit. |
@@ -67,6 +68,8 @@ Let an agent cut, caption and assemble video from your footage.
 ### Motion Graphics
 
 Code-driven video: the agent writes HTML, GSAP or Canvas and renders it to MP4.
+
+For combining rendered motion scenes with footage cuts and captions, see [OrkasVideoStudio in Editing](#editing).
 
 | Name | Type | What it does |
 |---|---|---|

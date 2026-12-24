@@ -2,7 +2,7 @@
 
 A community-maintained list of skills, plugins, MCP servers and rule files for Claude, organised by what you want to do. Each entry says what it is and links to its repo.
 
-cfe.zyrodev.in/
+**Website:** [cfe.zyrodev.in](https://cfe.zyrodev.in/)
 
 > Free or freemium only: no paid-only tools. Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). Install steps are left out on purpose: follow each repo's README.
 >

@@ -16,7 +16,7 @@ A community-maintained list of skills, plugins, MCP servers and rule files for C
 - **[Games](#games)**: [Game Dev](#game-dev) · [Modding](#modding)
 - **[Writing](#writing)**: [Research Writing](#research-writing) · [Style & Fiction](#style--fiction)
 - **[Research](#research)**: [Web Research](#web-research) · [Investigation & Analysis](#investigation--analysis)
-- **[Productivity](#productivity)**: [Notes & Knowledge](#notes--knowledge) · [Product & Business](#product--business) · [Finance](#finance) · [Smart Home](#smart-home) · [Messaging](#messaging)
+- **[Productivity](#productivity)**: [Notes & Knowledge](#notes--knowledge) · [Product & Business](#product--business) · [Documents & Office](#documents--office) · [Finance](#finance) · [Smart Home](#smart-home) · [Messaging](#messaging)
 - **[Career](#career)**: [Job Search](#job-search)
 - **[Discovery](#discovery)**: [Skill & Plugin Directories](#skill--plugin-directories)
 - **[Standalone](#standalone)**: [Media Tools](#media-tools) · [Local Models & OCR](#local-models--ocr) · [Agents & Harnesses](#agents--harnesses) · [Examples & Demos](#examples--demos)
@@ -145,6 +145,7 @@ Make agents produce better-looking interfaces.
 | [onlook](https://github.com/onlook-dev/onlook) | app | Apache-2.0 local-first editor where designers work in real code, using your own Claude Code or Codex account. Usage analytics are on by default in the official download. |
 | [stitch-skills](https://github.com/google-labs-code/stitch-skills) | skills | Apache-2.0 skills and plugins from Google Labs for designing with Google Stitch. Needs the Stitch MCP server and a Stitch API key, so your prompts go to Google. |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | skill | Skills that help Claude make better animation and interface design choices. |
+| [apple-design-skill](https://github.com/dickwu/apple-design-skill) | skill | MIT skill that reviews mobile and desktop interfaces against Apple's Human Interface Guidelines, covering SwiftUI, Flutter, React Native, Tauri and Electron. Not affiliated with Apple. |
 
 ### Diagrams
 
@@ -268,6 +269,7 @@ Add structure to how the agent plans, reviews and tests, so it stops jumping str
 | [claude-code-harness](https://github.com/Chachamaru127/claude-code-harness) | plugin | MIT development harness for Claude Code and other agents that adds project instructions and checks around the work. Review the project changes its setup proposes before accepting. |
 | [Waza](https://github.com/tw93/Waza) | skill | Eight everyday engineering habits packaged as skills, such as planning, reviewing a diff and finding the root cause of a bug. |
 | [autoresearch](https://github.com/uditgoenka/autoresearch) | skill | Runs goal-directed loops in Claude Code: change something, measure it, keep or discard it, repeat. Long loops can use a lot of tokens. |
+| [plannotator](https://github.com/backnotprop/plannotator) | plugin | Apache-2.0 plugin that opens Claude's plans, documents and code changes in your browser so you can mark them up and send the feedback back. Large share links are encrypted and uploaded; sharing can be turned off. |
 
 ### Multi-Agent & Orchestration
 
@@ -320,6 +322,7 @@ Learn how Claude Code works and get more out of it.
 | [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | tutorial | 17-lesson Python tutorial on building a Claude Code-style agent harness from scratch. Needs your own Anthropic API key; the lesson agents run shell commands. |
 | [claude-code-tips](https://github.com/ykdojo/claude-code-tips) | guide + plugin | 45+ tips for getting more from Claude Code, with a custom status line and the dx plugin of everyday dev skills. It shows running with permission prompts off inside a container, which is risky outside one. |
 | [rederive](https://github.com/EricJujianZou/rederive) | skill | Teaches you a codebase by asking questions until you design it yourself from first principles, without explaining. Runs locally with no telemetry. |
+| [claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) | guide | Claude Code guide from first task to agent design, security and team use, with cheat sheets and a quiz. CC BY-SA 4.0. |
 
 ### Code Review & Safety
 
@@ -350,6 +353,7 @@ Spend fewer tokens or dollars, and see where they go.
 | [headroom](https://github.com/headroomlabs-ai/headroom) | app | Compression layer that shrinks tool output, logs and files before they reach Claude, usable as a wrapper, proxy or MCP server. Telemetry can be turned off; a paid Teams offering is separate. |
 | [token-optimizer](https://github.com/alexgreensh/token-optimizer) | plugin | Plugin that finds wasted tokens, checkpoints sessions across compaction and shows cost on a local dashboard. PolyForm Noncommercial: free for personal use and businesses under 5 people. |
 | [mcp2cli](https://github.com/knowsuchagency/mcp2cli) | CLI + skill | Turns any MCP server, OpenAPI spec or GraphQL endpoint into a command-line tool at runtime, so an agent doesn't load every tool schema each turn; ships a skill for Claude Code. Supports OAuth and can send your credentials to the APIs you point it at. |
+| [CodexBar](https://github.com/steipete/CodexBar) | app | MIT menu bar app for macOS 14+, with a Linux desktop version, that shows usage limits and reset times for Claude and other AI coding tools. Reuses your existing logins, which can include browser cookies. |
 
 ### Providers & Routing
 
@@ -376,6 +380,7 @@ Stop the agent forgetting everything between sessions. Obsidian tools are under 
 | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) | skill | Turns a technical book PDF into a chaptered skill Claude can consult on demand. Don't redistribute skills made from copyrighted books. |
 | [cognee](https://github.com/topoteretes/cognee) | plugin | Memory layer that turns documents, code and chats into a knowledge graph agents can search across sessions; installs as a Claude Code plugin and runs locally. Using an LLM key sends data to that provider; Cognee Cloud is an optional paid service. |
 | [agent-memory](https://github.com/tigerless-labs/agent-memory) | CLI + skill | MIT long-term memory for Claude Code and Codex: plain Markdown files are the source of truth, retrieval is local with no API key, and writes fire at conversation boundaries. |
+| [agentmemory](https://github.com/rohitg00/agentmemory) | MCP + plugin | Apache-2.0 memory that captures coding sessions and recalls decisions and fixes across Claude Code and other agents. Stored on your machine by default; keyword search needs no API key. |
 
 ### Code Intelligence
 
@@ -390,6 +395,8 @@ Help the agent understand a large codebase without re-reading it. Memory tools a
 | [serena](https://github.com/oraios/serena) | MCP | Toolkit that gives Claude IDE-style semantic code search, editing and refactoring. GPL-3.0; an optional JetBrains plugin is paid. |
 | [floorplan](https://github.com/haydenschmitty/floorplan) | plugin | Claude Code plugin that has Claude read your codebase and draw an interactive plain-English map of its parts, files and connections. Runs locally on your existing Claude plan. |
 | [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | plugin | MIT tool that turns a codebase into an interactive knowledge graph you can open without an LLM. It installs with a curl-to-bash script, so read it first; the README also promotes the team's commercial agent. |
+| [repomix](https://github.com/yamadashy/repomix) | CLI + MCP | MIT tool that packs a whole repository into one AI-friendly file, with token counts and a check that leaves out files containing credentials. Also usable in the browser. |
+| [code-review-graph](https://github.com/tirth8205/code-review-graph) | MCP + CLI | MIT tool that maps your code into a local graph and shows Claude which callers, dependents and tests a change could break. Cloud embeddings are opt-in. |
 
 ### Browser & Computer Control
 
@@ -431,6 +438,8 @@ Teach the agent to write better code in one language or framework.
 | Name | Type | What it does |
 |---|---|---|
 | [SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill) | skill | Helps Claude write modern SwiftUI, covering API usage, design, performance and accessibility. |
+| [dotnet/skills](https://github.com/dotnet/skills) | skills | MIT skills from the .NET team for C# and .NET work, including data access, performance and debugging. |
+| [antfu/skills](https://github.com/antfu/skills) | skills | MIT skills from Anthony Fu for Vite, Nuxt, Vitest, pnpm and related web tooling, plus his own coding preferences. |
 
 ### MCP Tools
 
@@ -470,6 +479,7 @@ Build a game: engine skills, MCP servers and a full studio workflow.
 | [Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) | MCP + skills | Apache-2.0 plugin that lets Claude Code and other agents read and change Unity scenes, prefabs, assets and C# code, with an edit and test loop. The MCP server can run locally or hosted, so check where yours runs. |
 | [godogen](https://github.com/htdt/godogen) | skills | MIT skills for building games with Godot, Bevy, Babylon.js or three.js, with headless screenshots and video capture and optional asset generation. Generation uses your own paid API keys, and the agent asks before its first paid call. |
 | [unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | plugin | Epic's plugin for driving the Unreal Editor from Claude Code over MCP. Needs the ModelContextProtocol and AllToolsets plugins enabled in the editor. |
+| [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | plugin | MIT skills that generate 2D sprite sheets, animations and maps for games. Uses your own image provider key or signed-in CLI, so generation can cost money. |
 
 ### Modding
 
@@ -559,6 +569,16 @@ Skills for product managers and founders.
 | [pm-skills](https://github.com/phuryn/pm-skills) | plugin | Marketplace of 69 product-management skills and 42 chained workflows covering discovery, strategy, PRDs, launch and metrics. |
 | [Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) | plugin | 77 product-management skills and 6 workflows for PRDs, roadmaps, discovery and research. CC BY-NC-SA 4.0: non-commercial use only. |
 | [skills](https://github.com/slavingia/skills) | plugin | Ten skills based on The Minimalist Entrepreneur that walk you through finding a community, validating an idea, building an MVP, pricing and growing a business. |
+
+### Documents & Office
+
+Make and edit documents, spreadsheets and slides. More slide tools are under [UI](#ui).
+
+| Name | Type | What it does |
+|---|---|---|
+| [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | CLI + skill | Apache-2.0 tool that lets Claude read, edit and preview Word, Excel and PowerPoint files without Office installed. Updates itself by default; this can be turned off. |
+| [Kami](https://github.com/tw93/Kami) | skill | MIT layout rules and templates that help Claude produce well-designed PDFs, images and editable PowerPoint files. |
+| [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | skill | AGPL-3.0 skill that makes single-file HTML slide decks in magazine or Swiss style, with a presenter mode. Main README is Chinese, with an English version. |
 
 ### Finance
 
